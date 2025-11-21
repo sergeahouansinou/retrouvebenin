@@ -1,0 +1,7 @@
+{
+  "name": "RetrouveBénin",
+  "description": "Une plateforme communautaire pour signaler les objets perdus et trouvés au Bénin.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
